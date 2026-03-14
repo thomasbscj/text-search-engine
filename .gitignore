@@ -1,0 +1,7 @@
+.env
+makefile
+.local.env
+.vscode
+./bin
+aa-tests-folder
+program-use
